@@ -1,0 +1,10 @@
+chromadb
+jupyterlab
+openai
+pdfplumber
+pydantic
+python-dotenv
+requests
+sentence-transformers
+tavily-python
+typing-extensions
